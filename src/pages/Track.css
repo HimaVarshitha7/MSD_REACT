@@ -1,0 +1,46 @@
+.track-section {
+  padding: 60px 20px;
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.track-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.track-description {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.track-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.track-step {
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.track-step.completed {
+  border-left: 6px solid #27ae60;
+  background: #eafaf1;
+}
+
+.track-step.active {
+  border-left: 6px solid #f1c40f;
+  background: #fffbe6;
+  font-weight: bold;
+}

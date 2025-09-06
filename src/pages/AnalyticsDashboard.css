@@ -1,0 +1,34 @@
+.analytics-section {
+  padding: 60px 20px;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.analytics-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.analytics-description {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.analytics-card {
+  background: #f1f9ff;
+  border: 2px solid #1a73e8;
+  border-radius: 10px;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}

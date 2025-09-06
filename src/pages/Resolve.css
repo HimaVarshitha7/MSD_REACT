@@ -1,0 +1,33 @@
+.resolve-section {
+  padding: 60px 20px;
+  background: #fdfdfd;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.resolve-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.resolve-description {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.resolve-box {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #eafaf1;
+  border: 2px solid #27ae60;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.resolve-box h3 {
+  color: #27ae60;
+  margin-bottom: 10px;
+}

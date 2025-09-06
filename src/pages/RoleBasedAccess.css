@@ -1,0 +1,40 @@
+.role-section {
+  padding: 60px 20px;
+  background: #f9fafc;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.role-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.role-description {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.role-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.role-card {
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  border: 2px solid #1a73e8;
+  min-width: 200px;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.role-card:hover {
+  transform: scale(1.05);
+}

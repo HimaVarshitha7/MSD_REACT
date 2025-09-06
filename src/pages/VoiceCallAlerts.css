@@ -1,0 +1,28 @@
+.voice-section {
+  padding: 60px 20px;
+  background: #f4f6f9;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.voice-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.voice-description {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.voice-box {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #eafaf1;
+  border: 2px solid #1a73e8;
+  border-radius: 10px;
+}
